@@ -1,0 +1,14 @@
+[package]
+name = "pixel_rift_assets"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pixel_rift_engine = { path = "../pixel_rift_engine" }
+image = "0.25"
+serde = { version = "1", features = ["derive"] }
+ron = "0.7"
+
+[[bin]]
+name = "pixel_rift_assets"
+path = "src/main.rs"

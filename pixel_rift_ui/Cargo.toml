@@ -1,0 +1,12 @@
+[package]
+name = "pixel_rift_ui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pixel_rift_engine = { path = "../pixel_rift_engine" }
+macroquad = "0.4"
+
+[[bin]]
+name = "pixel_rift_ui"
+path = "src/main.rs"

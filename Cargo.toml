@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "pixel_rift_engine",
+    "pixel_rift_game",
+    "pixel_rift_ui",
+    "pixel_rift_assets",
+    "pixel_rift_cli",
+]
+default-members = ["pixel_rift_game"]
+
+[workspace.dependencies]
+# Motor core
+macroquad = "0.4"
+
+# Datos y serialización
+serde = { version = "1", features = ["derive"] }
+ron = "0.7"
+
+# Assets
+image = "0.25"
+
+# Utilidades
+thiserror = "1"
+anyhow = "1"
+log = "0.4"
+env_logger = "0.11"

@@ -1,0 +1,14 @@
+[package]
+name = "pixel_rift_game"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pixel_rift_engine = { path = "../pixel_rift_engine" }
+macroquad = "0.4"
+serde = { version = "1", features = ["derive"] }
+ron = "0.7"
+
+[[bin]]
+name = "pixel_rift_game"
+path = "src/main.rs"

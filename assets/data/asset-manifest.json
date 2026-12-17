@@ -1,0 +1,125 @@
+{
+  "version": "1.0.0",
+  "project": "Pixel Rift",
+  "generated": "2026-12-17",
+  "categories": {
+    "sprites": {
+      "backgrounds": {
+        "source": "kenney_new-platformer-pack-1.1.zip → Sprites/Backgrounds/",
+        "biomes": ["grass", "dirt", "sand", "snow", "stone", "purple"],
+        "usage": "Parallax por mundo (6 biomas base)"
+      },
+      "characters": {
+        "source": "kenney_new-platformer-pack-1.1.zip → Sprites/Characters/",
+        "variants": ["beige", "green", "pink", "purple", "yellow"],
+        "animations": ["idle", "walk_a", "walk_b", "jump", "climb_a", "climb_b", "duck", "hit", "front"],
+        "usage": "Protagonista Rift + capa dinámica por power-up"
+      },
+      "enemies": {
+        "source": "kenney_new-platformer-pack-1.1.zip → Sprites/Enemies/ + qq_bosses.zip + spritesheets.zip",
+        "base_types": ["saw", "fly", "fish_purple", "bee", "barnacle_attack", "worm_ring", "worm_normal", "snail", "slime_spike", "slime_normal", "slime_fire", "slime_block", "mouse", "ladybug", "frog", "fish_yellow", "fish_blue", "block"],
+        "boss_sprites": ["boss_cinderdragon", "boss_defiledspriggan", "boss_goblinbigboss", "boss_hagmatriarch", "boss_lich", "boss_theinevitable", "boss_thenightmother", "boss_voidelemental", "boss_witchking", "monster_vampire"],
+        "extra_sprites": ["acid2", "andromalius", "disciple", "flameball", "gnu", "mage-1", "mage-2", "mage-3", "mage-bullet", "minion", "shadow", "tentacles"],
+        "usage": "19 tipos base Kenney + 10 jefes + 12 sprites extra"
+      },
+      "tiles": {
+        "source": "kenney_new-platformer-pack-1.1.zip → Sprites/Tiles/ + abstract-platformer",
+        "biomes": ["grass", "dirt", "sand", "snow", "stone", "purple"],
+        "abstract_tiles": ["blue", "brown", "green", "yellow"],
+        "usage": "6 biomas Kenney + 4 colores abstract para mundos 7/8/9/10/11/12"
+      },
+      "ui": {
+        "source": "kenney_ui-pack.zip → PNG/ + arkanalook + guibuttons",
+        "colors": ["Blue", "Green", "Grey", "Red", "Yellow"],
+        "elements": ["buttons", "checks", "sliders", "arrows", "icons", "stars"],
+        "usage": "Menús, HUD, configuración, touch controls"
+      },
+      "particles": {
+        "source": "kenney_particle-pack.zip → PNG (Transparent)/",
+        "types": ["circle", "fire", "flame", "magic", "smoke", "spark", "star", "trace", "twirl", "light", "flare", "muzzle", "scorch", "scratch", "slash", "window"],
+        "usage": "Power-ups, efectos, weather, muertes de enemigos"
+      }
+    },
+    "audio": {
+      "music": {
+        "source": "Incompetech (20+ MP3 descargados por el usuario)",
+        "status": "PENDIENTE — copiar MP3s a assets/audio/music/",
+        "files": [
+          "C-Funk.mp3", "Celebration.mp3", "Chill Wave.mp3", "Cloud Dancer.mp3",
+          "Cretaceous Dawn.mp3", "Dentaneosuchus Hunt.mp3", "Funky Chunk.mp3",
+          "I Got a Stick Arr Bryan Teoh.mp3", "Funky Boxstep.mp3",
+          "I Got a Stick Feat James Gavins.mp3", "Loopster.mp3", "Lord of the Rangs.mp3",
+          "Mesmerizing Galaxy Loop.mp3", "Organic Grunge.mp3", "Sauropod Spotting.mp3",
+          "Sergio's Magic Dustbin.mp3", "Shaving Mirror.mp3", "That Zen Moment.mp3",
+          "The Britons.mp3", "Your Call.mp3", "ZigZag.mp3"
+        ],
+        "usage": "Música por mundo, jefes, menús, créditos"
+      },
+      "sfx_steps": {
+        "source": "Freesound (13 WAV)",
+        "files": [
+          "151238__owlstorm__hard-female-footstep-2.wav",
+          "329600__inspectorj__footsteps-dry-leaves-d.wav",
+          "329605__inspectorj__footsteps-light-mud-a.wav",
+          "329607__inspectorj__footsteps-puddles-c.wav",
+          "340983__soundsaregr8__footstep-on-wood.wav",
+          "384422__cabled_mess__footstep-in-the-snow_02-raw.wav",
+          "384901__ali_6868__knight-left-footstep-forestgrass-5-with-chainmail.wav",
+          "403170__fallujahqc__footstep_wood.wav",
+          "613849__nox_sound__footsteps_mountain_boots_snow_walk_mono.wav",
+          "620334__marb7e__footsteps_leather_wood_walk04.wav",
+          "744710__letterborne__forest_footsteps_6x.wav",
+          "754787__evanboyerman__walk-footstep-with-clothing-foley-6-hard-floorwooden.wav",
+          "878576__artninja__creature_or_zombie_footstep_11032026.wav"
+        ],
+        "usage": "Pasos por material (hierba, piedra, nieve, arena, madera, metal, hielo, agua)"
+      },
+      "sfx_general": {
+        "source": "kenney_impact-sounds.zip + GUI_Sound_Effects_by_Lokif.7z",
+        "kenney_files": [
+          "sfx_bump.ogg", "sfx_coin.ogg", "sfx_disappear.ogg", "sfx_gem.ogg",
+          "sfx_hurt.ogg", "sfx_jump-high.ogg", "sfx_jump.ogg", "sfx_magic.ogg",
+          "sfx_select.ogg", "sfx_throw.ogg", "click-a.ogg", "click-b.ogg",
+          "switch-a.ogg", "switch-b.ogg", "tap-a.ogg", "tap-b.ogg"
+        ],
+        "gui_files": [
+          "click.wav", "click_2.wav", "load.wav", "misc_menu.wav", "misc_menu_2.wav",
+          "misc_menu_3.wav", "misc_menu_4.wav", "misc_sound.wav", "negative.wav",
+          "negative_2.wav", "positive.wav", "save.wav", "sharp_echo.wav"
+        ],
+        "usage": "SFX UI, saltos, monedas, daño, magia, selecciones, menús"
+      }
+    },
+    "missing_assets": {
+      "music_by_world": {
+        "mundo_1_pradera": "Track alegre/aventurero",
+        "mundo_2_cueva": "Track misterioso/ambiental",
+        "mundo_3_nieve": "Track frío/melancólico",
+        "mundo_4_desierto": "Track épico/oriental",
+        "mundo_5_playa": "Track tropical/relajado",
+        "mundo_6_castillo": "Track gótica/tensión",
+        "mundo_7_cielo": "Track etérea/coral",
+        "mundo_8_selva": "Track tribal/densa",
+        "mundo_9_volcan": "Track intensa/pesada",
+        "mundo_10_neon": "Track synthwave/cyberpunk",
+        "mundo_11_espacio": "Track ambient/cósmica",
+        "mundo_12_nucleo": "Track épica final",
+        "jefes": "12 tracks de batalla de jefe",
+        "menus": "3-4 tracks de menú/créditos"
+      },
+      "boss_sprites": {
+        "status": "9 jefes PNG + archivos fuente (KRA/XCF) disponibles",
+        "necesario": "Animar en GrafX2 o LibreSprite para multifase"
+      },
+      "tiles_worlds_7_8_9": {
+        "mundo_7_cielo": "Tiles islas flotantes — abstract-platformer blue tiles",
+        "mundo_8_selva": "Tiles árboles/lianas — abstract-platformer green tiles",
+        "mundo_9_volcan": "Tiles lava/rocas — abstract-platformer red tiles"
+      },
+      "powerup_overlays": {
+        "status": "Faltan overlays visuales para el personaje",
+        "tipos": ["pluma/alas", "escudo", "linterna", "aleta", "imán", "invencibilidad", "estrella_final"]
+      }
+    }
+  }
+}
