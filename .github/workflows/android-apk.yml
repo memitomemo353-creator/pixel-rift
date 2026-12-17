@@ -22,12 +22,11 @@ jobs:
           targets: aarch64-linux-android, armv7-linux-androideabi, x86_64-linux-android
 
       - name: Instalar Android SDK y NDK
-        uses: nwtgck/actions-android-sdk@v2
+        uses: android-actions/setup-android@v2
         with:
           api-level: 34
           target: aarch64-linux-android
           ndk-version: r25c
-          cmdline-tools-version: latest
 
       - name: Configurar variables de entorno
         run: |
